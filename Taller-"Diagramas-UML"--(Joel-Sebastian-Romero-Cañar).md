@@ -6,7 +6,7 @@ Una clase es una categoría o grupo
 de cosas que tienen atributos
 (propiedades) y acciones similares.
 Por ejemplo, una clase "Carro" tiene
-como atirbutos a su modelo, año,
+como atributos a su modelo, año,
 placa, etc.; y sus métodos son
 acelerar, frenar, retroceder o girar.`
 
