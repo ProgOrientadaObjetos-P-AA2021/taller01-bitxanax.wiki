@@ -8,7 +8,10 @@ de cosas que tienen atributos
 Por ejemplo, una clase "Carro" tiene
 como atributos a su modelo, año,
 placa, etc.; y sus métodos son
-acelerar, frenar, retroceder o girar.`
+acelerar, frenar, retroceder o girar.
+
+`
+
 
 ## Diagrama de Objetos
 `Los diagramas de objetos describen
