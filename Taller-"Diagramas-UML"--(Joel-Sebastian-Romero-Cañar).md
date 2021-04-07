@@ -9,6 +9,7 @@ Por ejemplo, una clase "Carro" tiene
 como atributos a su modelo, año,
 placa, etc.; y sus métodos son
 acelerar, frenar, retroceder o girar.
+
 ![](https://scielo.conicyt.cl/fbpe/img/infotec/v25n5/art16-f3.jpg)
 
 ## Diagrama de Objetos
