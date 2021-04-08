@@ -1,4 +1,4 @@
-# Tipos de diagramas UML
+# # Tipos de diagramas UML
 ## Diagrama de Clases
 Describen la estructura estática de
 un sistema.
